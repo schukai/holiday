@@ -1,6 +1,6 @@
-# holiday data 0.6.1
+# holiday data 0.7.0
 
-Source-cited public holiday data for Austria, Belgium, Canada, Czechia, Germany, Estonia, Finland, France, the United Kingdom, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Norway, Poland, Portugal, Sweden, the United States, covering
+Source-cited public holiday data for Austria, Belgium, Canada, Czechia, Germany, Denmark, Estonia, Finland, France, the United Kingdom, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Norway, Poland, Portugal, Sweden, the United States, covering
 2007–2035. The release is an independently generated data
 projection; it does not contain the private development history, generators or
 archived source material.
@@ -19,6 +19,7 @@ claiming legal effects that sit outside that scope.
 | Canada (CA) | high | 2007–2035 | Six alternative employment-standards calendars: federal, Alberta, British Columbia, Manitoba, New Brunswick and Ontario; the country root and unreleased provinces and territories contain no holiday records |
 | Czechia (CZ) | high | 2007–2035 | Nationwide statutory calendar and all fourteen regional selectors; Good Friday begins in 2016; regional codes are product mnemonics |
 | Germany (DE) | high | 2007–2035 | All states and evidence-backed local branches |
+| Denmark (DK) | high | 2007–2035 | Named statutory holidays and first-order regions, including the 2027 merger; Great Prayer Day ends after 2023; Greenland and the Faroe Islands are outside scope |
 | Estonia (EE) | high | 2007–2035 | Nationwide statutory calendar and all fifteen counties; ordinary weekly Sundays and shortened working days are excluded; regional codes are product mnemonics |
 | Finland (FI) | high | 2007–2035 | Named national holidays, all first-order regions, Åland and historic Eastern Uusimaa |
 | France (FR) | high | 2007–2035 | FR legal regime including FR-971–978; NC, PF and WF are not included |
@@ -43,7 +44,10 @@ of this release:
 | Netherlands (NL) | current | Official classification evidence for 2007–2015 remains unavailable |
 | Monaco (MC) | research / rights-blocked | Official reuse permission is still required |
 | Andorra (AD) | research / evidence-and-model-blocked | Historic annual and parish instruments plus a sector-calendar variant model are still required |
-| Spain (ES) | research | First-order calendars are normalized through 2026; official 2027 evidence is preserved but not normalized; later appointments and territorial gaps remain |
+| Spain (ES) | research | First-order calendars cover 2007–2027. Later appointments and territorial gaps remain. |
+| Latvia (LV) | national implementation | The regional catalogue and the 2033 festival appointment remain open. |
+| Lithuania (LT) | national implementation | Regional selectors remain open. |
+| Slovenia (SI) | research | Original statutory evidence still needs acquisition and verification. |
 | Vatican City (VA) | research / rights-and-evidence-blocked | Reusable evidence for a general civil calendar has not been established |
 | Québec (CA-QC) | research | CNESST has granted permission for its own holiday website content; individual source rights and historic coverage still require verification. No Québec holiday records are released |
 | Canada (other remaining regimes) | research / rights-blocked | Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Saskatchewan and the three territories are not released; the `CA` root intentionally has no holidays |

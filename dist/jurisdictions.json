@@ -374793,6 +374793,171 @@
     },
     {
       "schema_version": 2,
+      "country": "DK",
+      "source_ids": [
+        "dk-national-public-holidays",
+        "dk-regional-structure-2007-2035"
+      ],
+      "jurisdictions": [
+        {
+          "code": "DK",
+          "type": "country",
+          "predecessors": [],
+          "successors": [],
+          "periods": [
+            {
+              "valid_from": "2007-01-01",
+              "valid_to": "2035-12-31",
+              "parent": null,
+              "name": "Denmark",
+              "aliases": [
+                "dk",
+                "denmark",
+                "danmark"
+              ],
+              "source_ids": [
+                "dk-national-public-holidays"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DK-1081",
+          "type": "state",
+          "predecessors": [],
+          "successors": [],
+          "periods": [
+            {
+              "valid_from": "2007-01-01",
+              "valid_to": "2035-12-31",
+              "parent": "DK",
+              "name": "Region Nordjylland",
+              "aliases": [
+                "1081",
+                "nordjylland"
+              ],
+              "source_ids": [
+                "dk-regional-structure-2007-2035"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DK-1082",
+          "type": "state",
+          "predecessors": [],
+          "successors": [],
+          "periods": [
+            {
+              "valid_from": "2007-01-01",
+              "valid_to": "2035-12-31",
+              "parent": "DK",
+              "name": "Region Midtjylland",
+              "aliases": [
+                "1082",
+                "midtjylland"
+              ],
+              "source_ids": [
+                "dk-regional-structure-2007-2035"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DK-1083",
+          "type": "state",
+          "predecessors": [],
+          "successors": [],
+          "periods": [
+            {
+              "valid_from": "2007-01-01",
+              "valid_to": "2035-12-31",
+              "parent": "DK",
+              "name": "Region Syddanmark",
+              "aliases": [
+                "1083",
+                "syddanmark"
+              ],
+              "source_ids": [
+                "dk-regional-structure-2007-2035"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DK-1084",
+          "type": "state",
+          "predecessors": [],
+          "successors": [
+            "DK-1086"
+          ],
+          "periods": [
+            {
+              "valid_from": "2007-01-01",
+              "valid_to": "2026-12-31",
+              "parent": "DK",
+              "name": "Region Hovedstaden",
+              "aliases": [
+                "1084",
+                "hovedstaden"
+              ],
+              "source_ids": [
+                "dk-regional-structure-2007-2035"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DK-1085",
+          "type": "state",
+          "predecessors": [],
+          "successors": [
+            "DK-1086"
+          ],
+          "periods": [
+            {
+              "valid_from": "2007-01-01",
+              "valid_to": "2026-12-31",
+              "parent": "DK",
+              "name": "Region Sjælland",
+              "aliases": [
+                "1085",
+                "sjælland"
+              ],
+              "source_ids": [
+                "dk-regional-structure-2007-2035"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DK-1086",
+          "type": "state",
+          "predecessors": [
+            "DK-1084",
+            "DK-1085"
+          ],
+          "successors": [],
+          "periods": [
+            {
+              "valid_from": "2027-01-01",
+              "valid_to": "2035-12-31",
+              "parent": "DK",
+              "name": "Region Østdanmark",
+              "aliases": [
+                "1086",
+                "østdanmark"
+              ],
+              "source_ids": [
+                "dk-regional-structure-2007-2035"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 2,
       "country": "EE",
       "source_ids": [
         "ee-statutory-calendar-2007-2035"

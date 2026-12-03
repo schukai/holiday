@@ -130,6 +130,13 @@
     "dist/ics/DE-TH-16064074.ics",
     "dist/ics/DE-TH.ics",
     "dist/ics/DE.ics",
+    "dist/ics/DK-1081.ics",
+    "dist/ics/DK-1082.ics",
+    "dist/ics/DK-1083.ics",
+    "dist/ics/DK-1084.ics",
+    "dist/ics/DK-1085.ics",
+    "dist/ics/DK-1086.ics",
+    "dist/ics/DK.ics",
     "dist/ics/EE-HA.ics",
     "dist/ics/EE-HI.ics",
     "dist/ics/EE-IV.ics",
@@ -396,10 +403,10 @@
     "dist/jurisdictions.json",
     "provenance/sources.json"
   ],
-  "archive": "holiday-0.6.1.zip",
+  "archive": "holiday-0.7.0.zip",
   "checksums": {
     "algorithm": "SHA-256",
-    "archive": "holiday-0.6.1.zip.sha256",
+    "archive": "holiday-0.7.0.zip.sha256",
     "contents": "SHA256SUMS"
   },
   "countries": [
@@ -408,6 +415,7 @@
     "CA",
     "CZ",
     "DE",
+    "DK",
     "EE",
     "FI",
     "FR",
@@ -542,6 +550,13 @@
     "DE-TH-16064074.ics",
     "DE-TH.ics",
     "DE.ics",
+    "DK-1081.ics",
+    "DK-1082.ics",
+    "DK-1083.ics",
+    "DK-1084.ics",
+    "DK-1085.ics",
+    "DK-1086.ics",
+    "DK.ics",
     "EE-HA.ics",
     "EE-HI.ics",
     "EE-IV.ics",
@@ -812,11 +827,11 @@
     "xml",
     "ics"
   ],
-  "release_date": "2026-10-28",
+  "release_date": "2026-12-03",
   "schema_version": 3,
   "status": "published",
-  "tag": "v0.6.1",
-  "version": "0.6.1",
+  "tag": "v0.7.0",
+  "version": "0.7.0",
   "years": {
     "from": 2007,
     "to": 2035

@@ -1,5 +1,5 @@
 {
-  "release_version": "0.6.1",
+  "release_version": "0.7.0",
   "schema_version": 2,
   "source_sets": {
     "jurisdiction": [
@@ -39,6 +39,8 @@
       "de-saxony-municipal-parts-2025",
       "de-thuringia-boundary-history",
       "de-thuringia-holiday-act",
+      "dk-national-public-holidays",
+      "dk-regional-structure-2007-2035",
       "ee-statutory-calendar-2007-2035",
       "fi-autonomy-act",
       "fi-eastern-uusimaa-merge-2011",
@@ -174,6 +176,7 @@
       "de-thuringia-holiday-act",
       "de-thuringia-world-childrens-day-2019",
       "de-unification-treaty-art-2",
+      "dk-national-public-holidays",
       "ee-statutory-calendar-2007-2035",
       "fi-autonomy-act",
       "fi-church-act-1993",
@@ -370,6 +373,9 @@
       "de-thuringia-holiday-act",
       "de-thuringia-world-childrens-day-2019",
       "de-unification-treaty-art-2",
+      "dk-national-public-holidays",
+      "dk-protocol-holiday-verification",
+      "dk-regional-structure-2007-2035",
       "ee-statutory-calendar-2007-2035",
       "eu-ee-cz-verification-2025-2026",
       "fi-almanac-holidays-2025",
@@ -621,6 +627,9 @@
       "de-thuringia-holiday-act",
       "de-thuringia-world-childrens-day-2019",
       "de-unification-treaty-art-2",
+      "dk-national-public-holidays",
+      "dk-protocol-holiday-verification",
+      "dk-regional-structure-2007-2035",
       "ee-statutory-calendar-2007-2035",
       "eu-ee-cz-verification-2025-2026",
       "fi-almanac-holidays-2025",
@@ -4559,6 +4568,148 @@
       "retrieved_at": "2026-10-06T10:58:55Z",
       "title": "Unification Treaty, Article 2",
       "url": "https://www.gesetze-im-internet.de/einigvtr/art_2.html"
+    },
+    {
+      "evidence": {
+        "licence_evidence_sha256": "224efb5984fa8eb9a1b2663a3949b9dd2822573c0d81b55ea4fb71f56657ac87",
+        "private_manifest_sha256": "a16a5d5a109cab2dc25844427fca3966718ac7c58252b1b44b886c46211118a4",
+        "source_artifact_sha256": "07230b62744a29cfeeda3cd18fc031da5074f7d3054ed9ed357dd8f6bfd23cf1"
+      },
+      "id": "dk-national-public-holidays",
+      "jurisdiction": "DK",
+      "licence": {
+        "attribution": "Folketinget and Retsinformation, act or bill number, source URL and retrieval date; dates independently encoded by the project.",
+        "compatibility": "compatible-with-cc-by-4.0-output",
+        "name": "Official acts and similar public instruments excluded from copyright under section 9 of the Danish Copyright Act",
+        "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+        "version": "Consolidated Act 1093 of 20 August 2023, section 9"
+      },
+      "processing": [
+        {
+          "input_sha256": [
+            "07230b62744a29cfeeda3cd18fc031da5074f7d3054ed9ed357dd8f6bfd23cf1",
+            "0d0976553684738b5f010e63a1d6be0e7384615a0fd97eb055f9958300764911",
+            "1ab4a44f9dc622ba5d34b05deccd9728890500c61bc61429c41393e7699879b6",
+            "224efb5984fa8eb9a1b2663a3949b9dd2822573c0d81b55ea4fb71f56657ac87",
+            "900e2132980d70abd9dc111703d1c8a92cc47225dd1c37230fe7c677d2124305",
+            "e1021671e56e5234833ae44f28b7a96f8471db2ec661960a96c4f121602012cb"
+          ],
+          "output_sha256": [
+            "9f265d88440c64dcc03d23595a32f04124830c2c3f5354b62ac51a4eba6097d7"
+          ],
+          "sequence": 1,
+          "summary": "Compare the official lists and review the abolition, recurrence, scope and reuse terms."
+        },
+        {
+          "input_sha256": [
+            "9f265d88440c64dcc03d23595a32f04124830c2c3f5354b62ac51a4eba6097d7"
+          ],
+          "output_sha256": [
+            "1403ece902656a8832fc8722fde5c05bc1f41fb6c10bf3d4c6b9fd2aeaed5e2a",
+            "559f90d2a7eedc72b5f8963cd5aee4d48768acb1e4e42cc01d02cfa57bf02309",
+            "cc278e72f6f09d3d9018c97957e87fcaa812210504d7bd1d61b0243b0bfb7bc2"
+          ],
+          "sequence": 2,
+          "summary": "Encode nationwide holidays, calculate annual control dates and define the national selector."
+        }
+      ],
+      "publisher": "Folketinget and Retsinformation",
+      "retrieved_at": "2026-12-03T00:27:32Z",
+      "title": "Named Danish public holidays and abolition of Great Prayer Day",
+      "url": "https://www.retsinformation.dk/eli/lta/2023/214/pdf"
+    },
+    {
+      "evidence": {
+        "licence_evidence_sha256": "224efb5984fa8eb9a1b2663a3949b9dd2822573c0d81b55ea4fb71f56657ac87",
+        "private_manifest_sha256": "b915eadf7cb54ad9fdd165da6c67e62f99db38a7089879687d9ce35e5184ac57",
+        "source_artifact_sha256": "797d7172de7dccbae9b4d2cfded87b4d4c90cd134080163cf675ea1f09969ace"
+      },
+      "id": "dk-protocol-holiday-verification",
+      "jurisdiction": "DK",
+      "licence": {
+        "attribution": "Danish Ministry of Foreign Affairs, Protocol Department, Danish Spring Holidays circular notes of 2025 and 2026.",
+        "compatibility": "compatible-with-cc-by-4.0-output",
+        "name": "Official administrative instruments under the Danish Copyright Act section 9",
+        "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+        "version": "Consolidated Act 1093/2023, section 9"
+      },
+      "processing": [
+        {
+          "input_sha256": [
+            "224efb5984fa8eb9a1b2663a3949b9dd2822573c0d81b55ea4fb71f56657ac87",
+            "797d7172de7dccbae9b4d2cfded87b4d4c90cd134080163cf675ea1f09969ace",
+            "d59563bc1b1520727506d360bc03ccb7b1b62d1efa7408815acc1cc2e74c608a"
+          ],
+          "output_sha256": [
+            "69148f15d33b5ca2cb89dbd1d18a77641e102756578567e9f36567f148c0adee"
+          ],
+          "sequence": 1,
+          "summary": "Read official diplomatic circular dates and compare the statutory holiday subset to Act 214."
+        },
+        {
+          "input_sha256": [
+            "69148f15d33b5ca2cb89dbd1d18a77641e102756578567e9f36567f148c0adee"
+          ],
+          "output_sha256": [
+            "fa851adbfd0656bae023b0208caa6b72617cd3ab024fc41b5572277eb70d7fdb"
+          ],
+          "sequence": 2,
+          "summary": "Verify overlapping 2025 and 2026 dates and independently compute annual vectors."
+        }
+      ],
+      "publisher": "Danish Ministry of Foreign Affairs",
+      "retrieved_at": "2026-12-03T02:03:00Z",
+      "title": "Danish Spring Holidays 2025 and 2026 protocol circular notes",
+      "url": "https://um.dk/en/about-us/the-protocol-department/news/circular-notes/danish-spring-holidays-2025/"
+    },
+    {
+      "evidence": {
+        "licence_evidence_sha256": "224efb5984fa8eb9a1b2663a3949b9dd2822573c0d81b55ea4fb71f56657ac87",
+        "private_manifest_sha256": "768910ba274693e4f6f142e4d0aef39411055fe89f9e8a74969676dfa647bfb4",
+        "source_artifact_sha256": "3adb81e2e2ea056325c0378437fc87629ab8151e96057d0677f0f417ea191778"
+      },
+      "id": "dk-regional-structure-2007-2035",
+      "jurisdiction": "DK",
+      "licence": {
+        "attribution": "Retsinformation, Regions and Transition Acts; Danish Health Data Authority reporting guidance; Central Person Register official authority-code notification.",
+        "compatibility": "compatible-with-cc-by-4.0-output",
+        "name": "Official acts and similar public instruments excluded from copyright under section 9 of the Danish Copyright Act",
+        "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+        "version": "Consolidated Act 1093/2023, section 9"
+      },
+      "processing": [
+        {
+          "input_sha256": [
+            "224efb5984fa8eb9a1b2663a3949b9dd2822573c0d81b55ea4fb71f56657ac87",
+            "3adb81e2e2ea056325c0378437fc87629ab8151e96057d0677f0f417ea191778",
+            "3d383ea41d50cc4fd9392dbe4f6ae18825bde95cbfcf2c2c76c215e74409d5cb",
+            "543003ddbb18aef1eaf3c7fd573121d32f41bf0d9138408f062b776432f13ea0",
+            "5efe899d794e496df4424999c362168e56dabf2a7ea6749561f17f80abc8b395",
+            "b54d0efb6ff4cf4c49c9dcebeff52df394a558da80e5db38f63eb0be9943f286"
+          ],
+          "output_sha256": [
+            "fb8891a8a58e784ba0b71d6a31a08699c32f92c7f8bdbcf5e31485e1b3a8a65d"
+          ],
+          "sequence": 1,
+          "summary": "Review published statutes, the Health Data Authority code table, CPR register assignment and section 9 reuse terms."
+        },
+        {
+          "input_sha256": [
+            "1403ece902656a8832fc8722fde5c05bc1f41fb6c10bf3d4c6b9fd2aeaed5e2a",
+            "fb8891a8a58e784ba0b71d6a31a08699c32f92c7f8bdbcf5e31485e1b3a8a65d"
+          ],
+          "output_sha256": [
+            "7135a193c3a8b0cc758016ac6ce21c5db7dc697c6489b04abdafa3df876f46f7",
+            "abe4be89e095b7d8daf05dfec37bca3c051ca435d03e2ba61450d531c6161214"
+          ],
+          "sequence": 2,
+          "summary": "Encode dated region identities and lineage; independently check inherited annual event dates."
+        }
+      ],
+      "publisher": "Retsinformation, Danish Health Data Authority and Central Person Register",
+      "retrieved_at": "2026-12-03T00:46:18Z",
+      "title": "Danish first-order regions and the 2027 merger",
+      "url": "https://www.retsinformation.dk/eli/lta/2024/70/pdf"
     },
     {
       "evidence": {

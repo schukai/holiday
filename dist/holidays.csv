@@ -54665,6 +54665,313 @@ date;country;region;id;kind;legal_status;scope;applicability;confirmation;condit
 2033-06-16;DE;DE-TH-16064074-L-LENGENFELD;CORPUS_CHRISTI;public;statutory;full;unconditional;confirmed;;;Corpus Christi;Fronleichnam;https://parldok.thueringer-landtag.de/ParlDok/dokument/11487/gesetz-und-verordnungsblatt-nr-35-1994.pdf
 2034-06-08;DE;DE-TH-16064074-L-LENGENFELD;CORPUS_CHRISTI;public;statutory;full;unconditional;confirmed;;;Corpus Christi;Fronleichnam;https://parldok.thueringer-landtag.de/ParlDok/dokument/11487/gesetz-und-verordnungsblatt-nr-35-1994.pdf
 2035-05-24;DE;DE-TH-16064074-L-LENGENFELD;CORPUS_CHRISTI;public;statutory;full;unconditional;confirmed;;;Corpus Christi;Fronleichnam;https://parldok.thueringer-landtag.de/ParlDok/dokument/11487/gesetz-und-verordnungsblatt-nr-35-1994.pdf
+2007-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-04-05;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-04-06;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-04-08;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-04-09;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-05-04;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2007-05-17;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-05-27;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-05-28;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2007-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-03-20;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-03-21;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-03-23;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-03-24;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-04-18;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2008-05-01;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-05-11;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-05-12;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2008-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-04-09;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-04-10;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-04-12;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-04-13;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-05-08;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2009-05-21;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-05-31;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-06-01;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2009-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-04-01;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-04-02;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-04-04;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-04-05;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-04-30;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2010-05-13;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-05-23;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-05-24;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2010-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-04-21;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-04-22;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-04-24;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-04-25;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-05-20;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2011-06-02;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-06-12;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-06-13;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2011-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-04-05;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-04-06;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-04-08;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-04-09;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-05-04;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2012-05-17;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-05-27;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-05-28;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2012-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-03-28;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-03-29;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-03-31;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-04-01;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-04-26;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2013-05-09;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-05-19;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-05-20;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2013-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-04-17;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-04-18;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-04-20;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-04-21;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-05-16;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2014-05-29;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-06-08;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-06-09;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2014-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-04-02;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-04-03;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-04-05;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-04-06;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-05-01;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2015-05-14;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-05-24;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-05-25;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2015-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-03-24;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-03-25;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-03-27;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-03-28;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-04-22;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2016-05-05;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-05-15;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-05-16;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2016-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-04-13;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-04-14;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-04-16;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-04-17;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-05-12;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2017-05-25;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-06-04;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-06-05;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2017-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-03-29;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-03-30;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-04-01;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-04-02;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-04-27;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2018-05-10;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-05-20;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-05-21;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2018-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-04-18;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-04-19;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-04-21;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-04-22;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-05-17;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2019-05-30;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-06-09;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-06-10;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2019-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-04-09;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-04-10;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-04-12;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-04-13;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-05-08;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2020-05-21;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-05-31;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-06-01;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2020-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-04-01;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-04-02;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-04-04;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-04-05;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-04-30;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2021-05-13;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-05-23;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-05-24;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2021-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-04-14;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-04-15;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-04-17;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-04-18;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-05-13;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2022-05-26;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-06-05;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-06-06;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2022-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-04-06;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-04-07;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-04-09;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-04-10;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-05-05;DK;*;GREAT_PRAYER_DAY;public;statutory;full;unconditional;confirmed;;;Great Prayer Day;Store bededag;https://www.retsinformation.dk/eli/lta/2023/270/pdf
+2023-05-18;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-05-28;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-05-29;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2023-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-03-28;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-03-29;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-03-31;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-04-01;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-05-09;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-05-19;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-05-20;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2024-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-04-17;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-04-18;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-04-20;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-04-21;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-05-29;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-06-08;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-06-09;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2025-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-04-02;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-04-03;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-04-05;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-04-06;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-05-14;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-05-24;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-05-25;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2026-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-03-25;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-03-26;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-03-28;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-03-29;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-05-06;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-05-16;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-05-17;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2027-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-04-13;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-04-14;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-04-16;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-04-17;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-05-25;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-06-04;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-06-05;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2028-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-03-29;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-03-30;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-04-01;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-04-02;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-05-10;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-05-20;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-05-21;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2029-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-04-18;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-04-19;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-04-21;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-04-22;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-05-30;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-06-09;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-06-10;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2030-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-04-10;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-04-11;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-04-13;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-04-14;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-05-22;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-06-01;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-06-02;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2031-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-03-25;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-03-26;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-03-28;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-03-29;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-05-06;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-05-16;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-05-17;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2032-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-04-14;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-04-15;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-04-17;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-04-18;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-05-26;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-06-05;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-06-06;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2033-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-04-06;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-04-07;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-04-09;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-04-10;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-05-18;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-05-28;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-05-29;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2034-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-01-01;DK;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;Nytårsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-03-22;DK;*;MAUNDY_THURSDAY;public;statutory;full;unconditional;confirmed;;;Maundy Thursday;Skærtorsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-03-23;DK;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;Langfredag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-03-25;DK;*;EASTER_SUNDAY;public;statutory;full;unconditional;confirmed;;;Easter Sunday;Påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-03-26;DK;*;EASTER_MONDAY;public;statutory;full;unconditional;confirmed;;;Easter Monday;Anden påskedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-05-03;DK;*;ASCENSION;public;statutory;full;unconditional;confirmed;;;Ascension Day;Kristi himmelfartsdag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-05-13;DK;*;PENTECOST_SUNDAY;public;statutory;full;unconditional;confirmed;;;Whit Sunday;Pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-05-14;DK;*;PENTECOST_MONDAY;public;statutory;full;unconditional;confirmed;;;Whit Monday;Anden pinsedag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-12-25;DK;*;CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Christmas Day;Juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
+2035-12-26;DK;*;SECOND_CHRISTMAS_DAY;public;statutory;full;unconditional;confirmed;;;Second Day of Christmas;Anden juledag;https://www.retsinformation.dk/eli/lta/2023/214/pdf
 2007-01-01;EE;*;NEW_YEAR;public;statutory;full;unconditional;confirmed;;;New Year's Day;uusaasta;https://www.riigiteataja.ee/akt/120122022005
 2007-02-24;EE;*;INDEPENDENCE_DAY;public;statutory;full;unconditional;confirmed;;;Independence Day and anniversary of the Republic of Estonia;iseseisvuspäev, Eesti Vabariigi aastapäev;https://www.riigiteataja.ee/akt/120122022005
 2007-04-06;EE;*;GOOD_FRIDAY;public;statutory;full;unconditional;confirmed;;;Good Friday;suur reede;https://www.riigiteataja.ee/akt/120122022005

@@ -1260,6 +1260,39 @@ Sources used to independently encode, scope and verify the released data:
 - Licence URL: https://www.gesetze-im-internet.de/urhg/__5.html
 - Attribution: Name the issuing public body, source title, source URL, retrieval date, and describe the independent encoding.
 
+## dk-national-public-holidays
+
+- Publisher: Folketinget and Retsinformation
+- Title: Named Danish public holidays and abolition of Great Prayer Day
+- Jurisdiction: DK
+- Official source: https://www.retsinformation.dk/eli/lta/2023/214/pdf
+- Retrieved: 2026-12-03T00:27:32Z
+- Licence/status: Official acts and similar public instruments excluded from copyright under section 9 of the Danish Copyright Act Consolidated Act 1093 of 20 August 2023, section 9
+- Licence URL: https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+- Attribution: Folketinget and Retsinformation, act or bill number, source URL and retrieval date; dates independently encoded by the project.
+
+## dk-protocol-holiday-verification
+
+- Publisher: Danish Ministry of Foreign Affairs
+- Title: Danish Spring Holidays 2025 and 2026 protocol circular notes
+- Jurisdiction: DK
+- Official source: https://um.dk/en/about-us/the-protocol-department/news/circular-notes/danish-spring-holidays-2025/
+- Retrieved: 2026-12-03T02:03:00Z
+- Licence/status: Official administrative instruments under the Danish Copyright Act section 9 Consolidated Act 1093/2023, section 9
+- Licence URL: https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+- Attribution: Danish Ministry of Foreign Affairs, Protocol Department, Danish Spring Holidays circular notes of 2025 and 2026.
+
+## dk-regional-structure-2007-2035
+
+- Publisher: Retsinformation, Danish Health Data Authority and Central Person Register
+- Title: Danish first-order regions and the 2027 merger
+- Jurisdiction: DK
+- Official source: https://www.retsinformation.dk/eli/lta/2024/70/pdf
+- Retrieved: 2026-12-03T00:46:18Z
+- Licence/status: Official acts and similar public instruments excluded from copyright under section 9 of the Danish Copyright Act Consolidated Act 1093/2023, section 9
+- Licence URL: https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+- Attribution: Retsinformation, Regions and Transition Acts; Danish Health Data Authority reporting guidance; Central Person Register official authority-code notification.
+
 ## ee-statutory-calendar-2007-2035
 
 - Publisher: Riigikogu and Vabariigi Valitsus / Riigi Teataja
